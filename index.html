@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANDEAN ORGANIC FOOD</title>
+
+<!-- Tipografía similar a Brevia -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --primario:#7AB51D;
+  --primario-oscuro:#5a8f14;
+  --primario-claro:#a5d65a;
+  --gris-fondo:#f6f6f8;
+  --gris-texto:#555;
+  --blanco:#ffffff;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Inter',sans-serif;
+}
+
+body{
+  background:var(--gris-fondo);
+  color:var(--gris-texto);
+  line-height:1.6;
+}
+
+/* ===== HEADER ===== */
+header{
+  background:url("https://www.andeanvalley.com/assets/images/products/@2_quinua_real_products.jpg") center/cover no-repeat;
+  padding:140px 20px;
+  text-align:center;
+  color:var(--blanco);
+}
+
+header h1{
+  font-size:3.2rem;
+  text-shadow:0 4px 10px rgba(0,0,0,.45);
+}
+
+header p{
+  margin-top:18px;
+  font-size:1.2rem;
+  max-width:850px;
+  margin-inline:auto;
+  text-shadow:0 3px 8px rgba(0,0,0,.45);
+}
+
+/* ===== NAV ===== */
+nav{
+  background:var(--blanco);
+  padding:15px 0;
+  box-shadow:0 4px 12px rgba(0,0,0,.06);
+}
+
+nav ul{
+  display:flex;
+  justify-content:center;
+  gap:35px;
+  list-style:none;
+}
+
+nav a{
+  color:var(--primario);
+  text-decoration:none;
+  font-weight:600;
+  text-transform:uppercase;
+  font-size:.9rem;
+}
+
+/* ===== SECCIONES ===== */
+section{
+  max-width:1200px;
+  margin:auto;
+  padding:80px 20px;
+}
+
+section h2{
+  text-align:center;
+  color:var(--primario-oscuro);
+  font-size:2.4rem;
+  margin-bottom:25px;
+}
+
+section p{
+  text-align:center;
+  max-width:900px;
+  margin:auto;
+}
+
+/* ===== GRID ===== */
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:35px;
+  margin-top:50px;
+}
+
+/* ===== CARDS ===== */
+.card{
+  background:var(--blanco);
+  border-radius:14px;
+  overflow:hidden;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+.card img{
+  width:100%;
+  height:200px;
+  object-fit:cover;
+}
+
+.card-content{
+  padding:30px;
+}
+
+.card h3{
+  color:var(--primario);
+  margin-bottom:10px;
+}
+
+.extra{
+  display:none;
+  margin-top:15px;
+  font-size:.95rem;
+}
+
+/* ===== BOTÓN ===== */
+.btn{
+  margin-top:15px;
+  padding:10px 22px;
+  background:var(--primario);
+  color:var(--blanco);
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+  font-size:.85rem;
+}
+
+.btn:hover{
+  background:var(--primario-oscuro);
+}
+
+/* ===== FORMULARIO ===== */
+form{
+  max-width:600px;
+  margin:50px auto 0;
+  background:var(--blanco);
+  padding:40px;
+  border-radius:14px;
+  box-shadow:0 12px 30px rgba(0,0,0,.08);
+}
+
+form input,form textarea{
+  width:100%;
+  padding:14px;
+  margin-bottom:18px;
+  border-radius:8px;
+  border:1px solid #ddd;
+}
+
+form button{
+  width:100%;
+  padding:15px;
+  background:var(--primario);
+  color:var(--blanco);
+  border:none;
+  border-radius:30px;
+  font-weight:600;
+}
+
+/* ===== FOOTER ===== */
+footer{
+  background:var(--primario-oscuro);
+  color:var(--blanco);
+  text-align:center;
+  padding:35px 20px;
+  font-size:.9rem;
+}
+
+/* ===== ANIMACIÓN NOSOTROS ===== */
+.fade-up {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+.fade-up.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#certificaciones .card {
+    background: #f54137;
+    color: #fff;
+    text-align: center;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+  <h1>ANDEAN ORGANIC FOOD</h1>
+  <p>Exportadores de quinua, amaranto y maca orgánica de origen andino</p>
+</header>
+
+<nav>
+<ul>
+  <li><a href="#nosotros">Nosotros</a></li>
+  <li><a href="#productos">Productos</a></li>
+  <li><a href="#certificaciones">Certificaciones</a></li>
+  <li><a href="#contacto">Contacto</a></li>
+</ul>
+</nav>
+
+<section id="nosotros">
+    <h2 class="fade-up">Nosotros</h2>
+    <p class="fade-up">
+        En ANDEAN ORGANIC FOOD promovemos alimentos saludables provenientes de los Andes,
+            respetando el medio ambiente, las comunidades locales y los métodos agrícolas tradicionales.
+    </p>
+</section>
+
+
+<section id="productos">
+<h2>Nuestros Productos</h2>
+
+<div class="grid">
+
+<div class="card">
+<img src="https://www.sindanorganic.com.bo/wp-content/uploads/2013/11/quinua1.jpg">
+<div class="card-content">
+<h3>Quinua Orgánica</h3>
+<p>Grano andino altamente nutritivo.</p>
+<div class="extra">
+Variedades blanca, roja y negra. Rica en proteínas,
+aminoácidos esenciales y fibra. Ideal para alimentos saludables.
+</div>
+<button class="btn" onclick="toggleInfo(this)">Ver más</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://www.sindanorganic.com.bo/wp-content/uploads/2013/11/amaranto1.jpg">
+<div class="card-content">
+<h3>Amaranto</h3>
+<p>Grano ancestral funcional.</p>
+<div class="extra">
+Alto contenido de calcio, hierro y proteínas.
+Usado en cereales, barras energéticas y productos sin gluten.
+</div>
+<button class="btn" onclick="toggleInfo(this)">Ver más</button>
+</div>
+</div>
+
+<div class="card">
+<img src="https://www.exquisitoperu.com/wp-content/uploads/2018/03/maca.jpg">
+<div class="card-content">
+<h3>Maca Orgánica</h3>
+<p>Raíz andina energizante.</p>
+<div class="extra">
+Disponible en polvo y derivados. Utilizada en suplementos
+y alimentos funcionales para bienestar y rendimiento.
+</div>
+<button class="btn" onclick="toggleInfo(this)">Ver más</button>
+</div>
+</div>
+
+</div>
+</section>
+
+<section id="certificaciones">
+<h2>Certificaciones</h2>
+<p>Cumplimos estándares internacionales de calidad, seguridad e inocuidad.</p>
+
+<div class="grid">
+<div class="card"><div class="card-content">
+<h3>Orgánico Certificado</h3>
+<img src="https://www.andeanvalley.com/assets/images/icons/Gluten-free.png">
+Producción libre de químicos para mercados internacionales.
+</div></div>
+
+<div class="card"><div class="card-content">
+<h3>Inocuidad Alimentaria</h3>
+<img src="https://www.andeanvalley.com/assets/images/icons/bpa-Free.png">
+Control de calidad y trazabilidad en toda la cadena productiva.
+</div></div>
+
+<div class="card"><div class="card-content">
+<h3>Comercio Justo</h3>
+<img src="https://www.andeanvalley.com/assets/images/icons/non-gmo.png">
+Relaciones responsables con productores andinos.
+</div></div>
+</div>
+</section>
+
+<section id="contacto">
+<h2>Contacto</h2>
+<p>Escríbenos y nos pondremos en contacto contigo.</p>
+
+<form action="#" method="post">
+<input type="text" placeholder="Nombre completo" required>
+<input type="email" placeholder="Correo electrónico" required>
+<input type="text" placeholder="Empresa">
+<textarea rows="5" placeholder="Mensaje" required></textarea>
+<button type="submit">Enviar mensaje</button>
+</form>
+</section>
+
+<footer>
+© 2025 ANDEAN ORGANIC FOOD | Alimentos orgánicos andinos
+</footer>
+
+<script>
+function toggleInfo(btn){
+  const extra = btn.previousElementSibling;
+  const visible = extra.style.display === "block";
+  extra.style.display = visible ? "none" : "block";
+  btn.textContent = visible ? "Ver más" : "Ver menos";
+}
+</script>
+<script>
+const elementos = document.querySelectorAll('.fade-up');
+
+const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+        if (entry.isIntersecting) {
+            entry.target.classList.add('visible');
+        }
+    });
+}, {
+    threshold: 0.2
+});
+
+elementos.forEach(el => observer.observe(el));
+</script>
+
+</body>
+</html>
